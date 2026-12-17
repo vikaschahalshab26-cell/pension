@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haryana Pension Planner – Vikas Chahal</title>
+<meta name="description" content="Free retirement check for Haryana Government employees: see your pension, gratuity and NPS money in today's money, and whether it is enough for your goal. By Vikas Chahal, Financial Planner.">
+<meta property="og:title" content="Haryana Pension Planner – Is your pension enough?">
+<meta property="og:description" content="Haryana sarkari karmchari: jaaniye retirement par kitni pension aur kitna paisa milega – aaj ke paise mein. By Vikas Chahal.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#102B4E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23176B4A'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EVC%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#102B4E;--blue:#1D4E89;--green:#176B4A;--red:light-dark(#b42318,#ff8a80);--bg:light-dark(#F5F7FA,#0b1626);--card:light-dark(#fff,#12233c);--ink:light-dark(#253247,#e6ecf5);--mute:light-dark(#5b6b82,#9fb0c8);--line:light-dark(#e2e8f0,#22385a);--soft:light-dark(#eef3fa,#183055);--gsoft:light-dark(#e7f4ee,#123a2b);--accent:light-dark(#176B4A,#3fbf89);--h:light-dark(#102B4E,#fff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em;color:var(--h)}h2{font-size:clamp(24px,4vw,32px)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;border:0;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.p{background:var(--green);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #5aa0ff;outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.muted{color:var(--mute)}.small{font-size:13.5px}.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;flex:1}
+.logo{width:40px;height:40px;border-radius:10px;background:var(--green);display:grid;place-items:center;font-weight:800;flex:none}
+.brand b{display:block;font-size:15px}.brand small{display:block;font-size:12px;opacity:.8}
+.lang{display:flex;border:1px solid #3a5b86;border-radius:9px;overflow:hidden}.lang button{background:none;border:0;color:#cfe0f5;padding:8px 11px;min-height:40px;cursor:pointer;font:inherit}.lang button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}
+.hero{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:30px 0 70px}
+.hero .hi{font-family:"Noto Sans Devanagari",Inter,sans-serif;color:#bfe9d3;font-weight:600;font-size:clamp(17px,2.2vw,21px);margin:0 0 10px}
+.hero h1{color:#fff;font-size:clamp(28px,4.6vw,44px);max-width:20ch}
+.hero p{color:#dbe6f5;max-width:58ch;margin:0}
+.steps3{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;color:#cfe0f5}
+.steps3 span b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--navy);font-size:12px;margin-right:6px}
+</style>
+<header><div class="wrap">
+ <div class="brand"><span class="logo">VC</span><span><b>VIKAS CHAHAL</b><small data-t="fp">Financial Planner | Mutual Fund Expert</small></span></div>
+ <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-hi" aria-pressed="false">हिं</button></div>
+</div></header>
+<section class="hero"><div class="wrap">
+ <p class="hi">हरियाणा सरकारी कर्मचारियों, जानिए रिटायरमेंट पर कितनी पेंशन और कितना पैसा मिलेगा!</p>
+ <h1 data-t="h1">Know your retirement &amp; pension. Is it enough for your goal?</h1>
+ <p data-t="sub">Haryana Pension Planner shows what you will get at retirement – and what it is really worth in today's money.</p>
+ <div class="steps3"><span><b>1</b><span data-t="st1">Your pension &amp; money</span></span><span><b>2</b><span data-t="st2">Is it enough?</span></span><span><b>3</b><span data-t="st3">How to close the gap</span></span></div>
+</div></section>
+
+<style>
+.form{margin-top:-46px;position:relative}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px 16px}
+.fld label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.fld input,.fld select{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:light-dark(#fff,#0e1d33);color:var(--ink);font:inherit;font-size:16px}
+.fld .hint{font-size:12.5px;color:var(--mute);margin-top:4px}
+.goal{background:var(--gsoft);border-radius:12px;padding:14px;margin-top:14px}
+.fld .unk{display:flex;gap:8px;align-items:center;font-size:13.5px;font-weight:500;margin:8px 0 0;min-height:32px;cursor:pointer}.fld .unk input{width:20px;height:20px;min-height:0;padding:0;flex:none}.fld input:disabled{opacity:.75}
+.err{background:light-dark(#fde8e8,#3b1515);color:light-dark(#9b1c1c,#f6a3a3);border-radius:10px;padding:10px 14px;margin-top:12px;font-size:14px}
+</style>
+<section class="wrap form">
+ <form class="card" id="f" novalidate>
+  <div class="g">
+   <div class="fld"><label for="name" data-t="lName">Your name (optional)</label><input id="name" autocomplete="name"></div>
+   <div class="fld"><label for="dob" data-t="lDob">Date of birth</label><input id="dob" type="date" value="1991-06-10"></div>
+   <div class="fld"><label for="doj" data-t="lDoj">Date of joining service</label><input id="doj" type="date" value="2015-08-01"></div>
+   <div class="fld"><label for="grp" data-t="lGrp">Retirement age</label><select id="grp"><option value="58">58 (Group A/B/C)</option><option value="60">60 (Group D)</option></select></div>
+   <div class="fld"><label for="basic" data-t="lBasic">Current basic pay (₹/month)</label><input id="basic" type="number" inputmode="numeric" value="40000"><div class="hint" data-t="hBasic">From your pay slip. DA 63% is added automatically.</div></div>
+   <div class="fld"><label for="scheme" data-t="lScheme">Pension scheme</label><select id="scheme"><option value="NPS">NPS</option><option value="UPS">UPS (opted)</option><option value="OPS">OPS (old pension)</option></select></div>
+   <div class="fld" id="w-corpus"><label for="corpus" data-t="lCorpus">Current NPS balance (₹)</label><input id="corpus" type="number" inputmode="numeric" value="900000"><label class="unk"><input type="checkbox" id="unk" checked> <span data-t="lUnk">I don't know – estimate from my joining date</span></label><div class="hint" id="h-corpus"></div></div>
+   <div class="fld"><label for="pc" data-t="lPc">8th Pay Commission (assumed)</label><select id="pc"><option value="0">No Pay Commission</option><option value="1.8">Fitment 1.80</option><option value="2" selected>Fitment 2.00</option><option value="2.28">Fitment 2.28</option></select><div class="hint" data-t="hPc">Not notified yet. Haryana from 2028; later commissions every 10 years.</div></div>
+   <div class="fld"><label for="savings" data-t="lSav">Your other savings today (₹)</label><input id="savings" type="number" inputmode="numeric" value="0"><div class="hint" data-t="hSav">Mutual funds, FD, PPF meant for retirement.</div></div>
+  </div>
+  <div class="goal g">
+   <div class="fld"><label for="goal" data-t="lGoal">Monthly expense you want after retirement – in today's money (₹)</label><input id="goal" type="number" inputmode="numeric" value="50000"><div class="hint" data-t="hGoal">What a comfortable month costs your family today.</div></div>
+   <div style="display:flex;align-items:end"><button class="btn p" type="submit" style="width:100%" data-t="go">Check my retirement</button></div>
+  </div>
+  <div id="err"></div>
+ </form>
+</section>
+
+<style>
+#res{padding-top:28px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:720px){.big{grid-template-columns:1fr}}
+.big .card span{display:block;font-size:14px;color:var(--mute)}
+.big .v{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:6px}
+.big .now{font-size:clamp(30px,5vw,42px);font-weight:800;color:var(--h);line-height:1.1}
+.big .then{font-size:15px;color:var(--mute)}
+.big .then s{opacity:.8}
+table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+table.cmp th,table.cmp td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}
+table.cmp th:first-child,table.cmp td:first-child{text-align:left}
+table.cmp th{font-size:13px;color:var(--mute);font-weight:600}
+table.cmp td.t{font-weight:800;color:var(--accent)}
+.eye{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14.5px;margin-top:12px}
+</style>
+<section id="res" class="wrap" hidden>
+ <h2 id="r-title"></h2>
+ <p class="muted" id="r-meta" style="margin-top:0"></p>
+ <div class="big">
+  <div class="card"><span data-t="b1">Your monthly pension, in today's money</span><div class="v"><b class="now num" id="b1"></b><span class="then" id="b1t"></span></div></div>
+  <div class="card"><span data-t="b2">Your retirement money (one-time), in today's money</span><div class="v"><b class="now num" id="b2"></b><span class="then" id="b2t"></span></div></div>
+ </div>
+ <div class="card" style="margin-top:14px">
+  <h3 data-t="cmpH">At retirement vs today's money (6% inflation)</h3>
+  <table class="cmp" id="cmp"></table>
+  <div class="eye" id="eye"></div>
+ </div>
+</section>
+
+<style>
+#gap{padding-top:26px}
+.bars .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,7.5em);gap:10px;align-items:center;margin:12px 0;font-size:15px}
+.bars .tr{height:26px;background:var(--soft);border-radius:8px;overflow:hidden}.bars .tr i{display:block;height:100%;border-radius:8px}
+.bars b{text-align:right}
+.verdict{font-size:clamp(20px,3vw,26px);font-weight:800;margin:4px 0 6px}
+.verdict.bad{color:var(--red)}.verdict.ok{color:var(--accent)}
+@media(max-width:560px){.bars .r{grid-template-columns:minmax(0,1fr) auto}.bars .tr{grid-column:1/-1;order:3}}
+</style>
+<section id="gap" class="wrap" hidden>
+ <div class="card">
+  <h3 data-t="gapH">Is it enough for your goal?</h3>
+  <div class="verdict" id="verdict"></div>
+  <div class="bars" id="bars"></div>
+  <p class="small muted" id="gapNote"></p>
+  <div class="eye" id="pcLine" hidden></div>
+ </div>
+</section>
+
+<style>
+#help{padding-top:26px;padding-bottom:30px}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px}
+@media(max-width:760px){.plan{grid-template-columns:1fr}}
+.sip{background:var(--navy);color:#fff;border-radius:16px;padding:22px}
+.sip h3{color:#fff}.sip .amt{font-size:clamp(34px,6vw,48px);font-weight:800;line-height:1.05;color:#7fe0b0}
+.sip p{color:#cfdcee;margin:.5em 0 0;font-size:14.5px}
+ol.how{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.how li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+ol.how li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--gsoft);color:var(--accent);font-weight:800;display:grid;place-items:center}
+ol.how b{color:var(--h)}
+.cta{background:linear-gradient(135deg,var(--green),#0f5a3b);color:#fff;border-radius:16px;padding:22px;margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.cta h3{color:#fff}.cta p{margin:0;color:#d7f0e4}.cta .btn{background:#fff;color:#0f5a3b}
+@media(max-width:680px){.cta{grid-template-columns:1fr}}
+</style>
+<section id="help" class="wrap" hidden>
+ <h2 data-t="helpH">How I will help you</h2>
+ <div class="plan">
+  <div class="sip">
+   <h3 data-t="sipH">To close the gap, start a monthly SIP of</h3>
+   <div class="amt num" id="sipAmt"></div>
+   <p id="sipNote"></p>
+  </div>
+  <div class="card">
+   <ol class="how">
+    <li><span><b data-t="h1t">Check your real numbers</b><br><span class="small muted" data-t="h1d">I verify your basic pay, service, NPS/UPS statement and benefits from your records.</span></span></li>
+    <li><span><b data-t="h2t">Set your retirement goal</b><br><span class="small muted" data-t="h2d">Monthly expenses, children's education, marriage, house – all in today's money.</span></span></li>
+    <li><span><b data-t="h3t">Build a plan to close the gap</b><br><span class="small muted" data-t="h3d">A simple mutual fund SIP plan that grows with your salary and DA hikes.</span></span></li>
+    <li><span><b data-t="h4t">Review every year</b><br><span class="small muted" data-t="h4d">After every DA hike, Pay Commission or promotion, we update the plan.</span></span></li>
+   </ol>
+  </div>
+ </div>
+ <div class="cta">
+  <div><h3 data-t="ctaH">Get your personalised retirement plan – free first call</h3><p>Vikas Chahal · WhatsApp +91 93992 79381</p></div>
+  <a class="btn" id="wa" target="_blank" rel="noopener" data-t="ctaB">Talk to Vikas on WhatsApp</a>
+ </div>
+</section>
+
+<style>
+footer{background:var(--navy);color:#cfdcee;padding:24px 0 40px;font-size:13px;margin-top:10px}
+footer b{color:#fff}footer a{color:#9fe0bf}
+</style>
+<footer><div class="wrap">
+ <p><b>VIKAS CHAHAL</b> · <span data-t="fp">Financial Planner | Mutual Fund Expert</span> · Haryana Pension Planner · Plan Today. Retire Confidently. · <a href="https://wa.me/919399279381" target="_blank" rel="noopener">+91 93992 79381</a></p>
+ <p id="assume"></p>
+ <p data-t="disc">Haryana Pension Planner is an independent retirement planning and financial estimation tool presented by Vikas Chahal. It is not an official Haryana Government website or government-authorized pension calculator. All results are indicative estimates based on available government notifications, applicable rules and user-selected assumptions. Actual salary, pension, gratuity, leave encashment and retirement benefits depend on individual service records, eligibility, applicable rules and competent authority approval. Future DA revisions, Pay Commission recommendations, investment returns and annuity rates are not guaranteed. Mutual fund investments are subject to market risks.</p>
+</div></footer>
+
+<script>
+/* Haryana Pension Planner – calculation engine (pure functions, no DOM).
+   Every rule value lives in RULES so an admin can update it; nothing official is hard-coded in formulas. */
+(function (root) {
+  'use strict';
+
+  // ---------- Default rules (sourced where noted; hypothetical values clearly flagged) ----------
+  var DEFAULT_RULES = {
+    rulesVersion: '2026-12-17',
+    retirementAge: { general: 58, groupD: 60 },          // Rule 143, HCS (General) Rules 2016
+    increment: { pct: 3, month: 7, matrixRound: 100 },    // 7th CPC matrix cells: +3%, rounded to nearest ₹100
+    da: { pc: '7th', rate: 63, effective: '2026-07-01', revisionsPerYear: 2 }, // FD Haryana order, Nov 2026
+    hra: {                                               // HCS (Allowances) Rules 2016 r.14 + 7th CPC DA linkage
+      slabs: [ { daUpTo: 25, X: 24, Y: 16, Z: 8 }, { daUpTo: 50, X: 27, Y: 18, Z: 9 }, { daUpTo: 1e9, X: 30, Y: 20, Z: 10 } ],
+      min: { X: 5400, Y: 3600, Z: 1800 }
+    },
+    ops: { minQSMonths: 117, maxHalfYears: 40, pensionPct: 50, minPension: 9000, maxPension: 112050,
+           commutationMaxPct: 40, commutationFactor: 8.371, restorationYears: 15, familyPct: 30, enhancedFamilyPct: 50 },
+    gratuity: { maxHalfYears: 66, divisor: 4, ceiling: 2500000, minQSMonths: 60 }, // ceiling ₹25 lakh w.e.f. 01.01.2025
+    leave: { maxDays: 300 },
+    nps: { empPct: 10, govPct: 14, maxLumpPct: 60, minAnnuityPct: 40, fullLumpUpTo: 800000, midSlabUpTo: 1200000, midSlabLump: 600000 },
+    ups: { empPct: 10, govIndPct: 10, govPoolPct: 8.5, fullQSMonths: 300, minQSMonths: 120, payoutPct: 50,
+           minPayout: 10000, familyPct: 60, lumpPctPerHalfYear: 10, maxCorpusWithdrawPct: 60, effective: '2025-08-01' },
+    pc8: { notionalEffective: '2026-01-01', haryanaImplementation: '2028-01-01', official: false },
+    scenarios: {
+      conservative: { daPerYear: 4, fitment: 1.80, returnPct: 8, realGainPct: 5, label: 'Conservative' },
+      moderate:     { daPerYear: 6, fitment: 2.00, returnPct: 10, realGainPct: 10, label: 'Moderate' },
+      optimistic:   { daPerYear: 8, fitment: 2.28, returnPct: 12, realGainPct: 15, label: 'Optimistic' }
+    },
+    inflationPct: 6,
+    annuityPct: 6.5
+  };
+
+  // ---------- Date helpers (month index = y*12 + m-1, avoids timezone bugs) ----------
+  function parseDate(s) {
+    if (!s || typeof s !== 'string') return null;
+    var p = s.split('-').map(Number);
+    if (p.length !== 3 || p.some(isNaN)) return null;
+    var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2]));
+    if (dt.getUTCFullYear() !== p[0] || dt.getUTCMonth() !== p[1] - 1 || dt.getUTCDate() !== p[2]) return null;
+    return { y: p[0], m: p[1], d: p[2] };
+  }
+  function idx(d) { return d.y * 12 + d.m - 1; }
+  function fromIdx(i) { return { y: Math.floor(i / 12), m: (i % 12) + 1, d: 1 }; }
+  function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+  function monthsBetween(a, b) { return (b.y - a.y) * 12 + (b.m - a.m) - (b.d < a.d ? 1 : 0); }
+  function fmtDate(d) { return d.y + '-' + String(d.m).padStart(2, '0') + '-' + String(d.d).padStart(2, '0'); }
+  function ageAt(dob, d) { return monthsBetween(dob, d) / 12; }
+
+  // Retirement: afternoon of last day of the month in which age is attained (DOB on 1st → previous month)
+  function retirementDate(dob, age) {
+    var attainIdx = (dob.y + age) * 12 + dob.m - 1;
+    if (dob.d === 1) attainIdx -= 1;
+    var r = fromIdx(attainIdx);
+    r.d = daysInMonth(r.y, r.m);
+    return r;
+  }
+
+  function roundMatrix(x, step) { return step ? Math.round(x / step) * step : Math.round(x); }
+  function r0(x) { return Math.round(x); }
+  function merge(base, over) {
+    var out = JSON.parse(JSON.stringify(base));
+    (function walk(t, o) {
+      Object.keys(o || {}).forEach(function (k) {
+        if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k]) && t[k] && typeof t[k] === 'object') walk(t[k], o[k]);
+        else t[k] = o[k];
+      });
+    })(out, over);
+    return out;
+  }
+
+  function hraRate(rules, daPct, cls) {
+    if (!cls || cls === 'none') return 0;
+    for (var i = 0; i < rules.hra.slabs.length; i++) if (daPct <= rules.hra.slabs[i].daUpTo) return rules.hra.slabs[i][cls] || 0;
+    return 0;
+  }
+
+  // ---------- Validation & eligibility ----------
+  function validate(p, calc) {
+    var errors = [], warnings = [];
+    var dob = parseDate(p.dob), doj = parseDate(p.doj);
+    if (!dob) errors.push('invalidDob');
+    if (!doj) errors.push('invalidDoj');
+    if (!(p.basic > 0)) errors.push('invalidBasic');
+    if (dob && doj) {
+      if (idx(doj) <= idx(dob) || ageAt(dob, doj) < 18) errors.push('dojBeforeAdult');
+      if (idx(doj) > idx(calc)) warnings.push('dojFuture');
+      var rd = retirementDate(dob, p.retireAge);
+      if (idx(rd) < idx(calc)) errors.push('alreadyRetired');
+      if (idx(doj) > idx(rd)) errors.push('dojAfterRetirement');
+    }
+    if (p.daPct < 0 || p.daPct > 1000) errors.push('invalidDa');
+    return { errors: errors, warnings: warnings };
+  }
+
+  function eligibility(p, rules) {
+    var doj = parseDate(p.doj), out = { OPS: 'unknown', NPS: 'unknown', UPS: 'unknown', notes: [] };
+    if (!doj) return out;
+    var pre2006 = idx(doj) < 2006 * 12;
+    out.OPS = pre2006 ? 'eligible' : (p.advertisedBefore2005 ? 'eligible' : 'not');
+    if (!pre2006 && p.advertisedBefore2005) out.notes.push('opsAdvert');
+    out.NPS = pre2006 ? 'not' : 'eligible';
+    out.UPS = pre2006 ? 'not' : (p.upsOpted ? 'eligible' : 'optional');
+    var sel = p.scheme;
+    if (sel === 'OPS' && out.OPS !== 'eligible') out.notes.push('opsNotEstablished');
+    if (sel === 'NPS' && out.NPS !== 'eligible') out.notes.push('npsNotEstablished');
+    if (sel === 'UPS' && out.UPS === 'not') out.notes.push('upsNotEstablished');
+    if (sel === 'UPS' && out.UPS === 'optional') out.notes.push('upsNotOpted');
+    return out;
+  }
+
+  // ---------- Core monthly projection ----------
+  function project(input, rulesIn, scenarioKey, overrides) {
+    var rules = rulesIn || DEFAULT_RULES;
+    var sc = merge(rules.scenarios[scenarioKey || 'moderate'], overrides || {});
+    var p = merge({
+      retireAge: rules.retirementAge.general, daPct: rules.da.rate, daEffective: rules.da.effective,
+      payMode: 'matrix', incPct: rules.increment.pct, incMonth: rules.increment.month, hraClass: 'Z',
+      otherAllowances: 0, deductions: 0, scheme: 'NPS', npsCorpus: 0, empPct: null, govPct: null,
+      npsReturn: null, annuityPct: rules.annuityPct, lumpPct: rules.nps.maxLumpPct, elAtRetirement: 300,
+      qsDeductMonths: 0, promotions: [], pc8Enabled: true, pc8Implementation: rules.pc8.haryanaImplementation,
+      pc8Notional: rules.pc8.notionalEffective, fitment: null, futurePCs: true, realGainPct: null, commutePct: 40, upsBenchmarkPct: 100, upsWithdrawPct: 0,
+      inv: { sip: 0, sipStepPct: 0, mfCorpus: 0, mfReturn: 12, ppfYearly: 0, ppfBalance: 0, ppfRate: 7.1, otherCorpus: 0, otherMonthly: 0, otherReturn: 8 },
+      inflationPct: rules.inflationPct, payCommission: '7th', daPerYear: null
+    }, input);
+    var calc = parseDate(p.calcDate) || (function () { var n = new Date(); return { y: n.getFullYear(), m: n.getMonth() + 1, d: n.getDate() }; })();
+    var v = validate(p, calc);
+    if (v.errors.length) return { ok: false, errors: v.errors, warnings: v.warnings };
+
+    var dob = parseDate(p.dob), doj = parseDate(p.doj);
+    var rDate = retirementDate(dob, p.retireAge);
+    var startIdx = idx(calc), retIdx = idx(rDate);
+    var fitment = p.fitment != null ? p.fitment : sc.fitment;
+    var daPerYear = p.daPerYear != null ? p.daPerYear : sc.daPerYear;
+    var perRev = rules.da.revisionsPerYear === 1 ? daPerYear : daPerYear / 2;
+    var revMonths = rules.da.revisionsPerYear === 1 ? [7] : [1, 7];
+    var retPct = p.npsReturn != null ? p.npsReturn : sc.returnPct;
+    var rm = Math.pow(1 + retPct / 100, 1 / 12) - 1;
+    var scheme = p.scheme;
+    var empPct = p.empPct != null ? p.empPct : (scheme === 'UPS' ? rules.ups.empPct : rules.nps.empPct);
+    var govPct = p.govPct != null ? p.govPct : (scheme === 'UPS' ? rules.ups.govIndPct : rules.nps.govPct);
+    var daEffIdx = idx(parseDate(p.daEffective) || parseDate(rules.da.effective));
+    var realGain = p.realGainPct != null ? p.realGainPct : sc.realGainPct;
+    var pcs = [];
+    if (p.pc8Enabled && p.payCommission === '7th') {
+      var n8 = idx(parseDate(p.pc8Notional) || parseDate(rules.pc8.notionalEffective));
+      var i8 = Math.max(n8, idx(parseDate(p.pc8Implementation) || parseDate(rules.pc8.haryanaImplementation)));
+      pcs.push({ name: '8th', not: n8, impl: i8, fitment: fitment });
+      if (p.futurePCs) for (var q = 1; q <= 4; q++) pcs.push({ name: (8 + q) + 'th', not: n8 + 120 * q, impl: i8 + 120 * q, fitment: null });
+    }
+    var daByIdx = {};
+    var promos = (p.promotions || []).map(function (x) { var d = parseDate(x.date); return d ? { i: idx(d), pct: +x.pct || 0, label: x.label || 'Promotion' } : null; }).filter(Boolean);
+
+    var scale = 1, basic = p.basic, da = p.daPct, corpus = p.npsCorpus || 0, pc = p.payCommission, revised = false;
+    var months = [], events = [], arrears = 0, totalEmp = 0, totalGov = 0, totalPool = 0;
+    var inv = p.inv, sip = inv.sip || 0, mf = inv.mfCorpus || 0, mfRm = Math.pow(1 + (inv.mfReturn || 0) / 100, 1 / 12) - 1;
+    var oth = inv.otherCorpus || 0, othRm = Math.pow(1 + (inv.otherReturn || 0) / 100, 1 / 12) - 1, sipInvested = 0;
+    var ppf = inv.ppfBalance || 0, ppfDeposited = 0, ppfInterestAcc = 0;
+
+    for (var i = startIdx; i <= retIdx; i++) {
+      var d = fromIdx(i), incThisMonth = 0, justRevised = false;
+      if (i > startIdx) {
+        // 1) Pay Commission revision (hypothetical, only for 7th CPC structure)
+        var pcNow = null;
+        pcs.forEach(function (x) { if (x.impl === i) pcNow = x; });
+        if (pcNow) {
+          var oldB = basic, oldDa = da, ff = pcNow.fitment;
+          if (ff == null) { var daN = daByIdx[pcNow.not] != null ? daByIdx[pcNow.not] : da; ff = Math.round((1 + daN / 100) * (1 + realGain / 100) * 100) / 100; }
+          var revs = 0; for (var k = pcNow.not + 1; k <= i; k++) if (revMonths.indexOf(fromIdx(k).m) >= 0) revs++;
+          basic = roundMatrix(basic * ff, p.payMode === 'matrix' ? rules.increment.matrixRound : 0);
+          da = r1(perRev * revs);
+          var monthsArr = Math.max(0, i - pcNow.not);
+          // rough estimate: average DA over the arrears window on both sides
+          var arr = Math.max(0, monthsArr * (basic * (1 + da / 200) - oldB * (1 + (oldDa - da / 2) / 100)));
+          if (pcNow.name === '8th') arrears = arr;
+          events.push({ i: i, type: 'pc', pc: pcNow.name, fitment: ff, text: pcNow.name + ' Pay Commission (hypothetical) – fitment ' + ff.toFixed(2) + ': ₹' + r0(oldB).toLocaleString('en-IN') + ' → ₹' + r0(basic).toLocaleString('en-IN'), from: oldB, to: basic, arrears: r0(arr) });
+          pc = pcNow.name; revised = true; scale *= ff; justRevised = true;
+        }
+        // 2) Annual increment
+        if (d.m === p.incMonth) {
+          var nb = p.payMode === 'matrix' ? roundMatrix(basic * (1 + p.incPct / 100), rules.increment.matrixRound) : basic * (1 + p.incPct / 100);
+          incThisMonth = nb - basic; basic = nb;
+        }
+        // 3) Promotion / MACP
+        promos.forEach(function (pr) {
+          if (pr.i === i) {
+            var b0 = basic; basic = p.payMode === 'matrix' ? roundMatrix(basic * (1 + pr.pct / 100), rules.increment.matrixRound) : basic * (1 + pr.pct / 100);
+            events.push({ i: i, type: 'promo', text: pr.label + ' (+' + pr.pct + '%): ₹' + r0(b0).toLocaleString('en-IN') + ' → ₹' + r0(basic).toLocaleString('en-IN'), from: b0, to: basic });
+          }
+        });
+        // 4) DA revision (assumption: +perRev on each revision date after last notified DA)
+        if (revMonths.indexOf(d.m) >= 0 && i > daEffIdx && !justRevised) da = r1(da + perRev);
+      }
+      daByIdx[i] = da;
+      var rate = pc !== '5th' && pc !== '6th' ? hraRate(rules, da, p.hraClass) : hraRate(rules, 51, p.hraClass);
+      var hra = rate ? Math.max(basic * rate / 100, (rules.hra.min[p.hraClass] || 0) * scale) : 0;
+      var daAmt = basic * da / 100;
+      var gross = basic + daAmt + hra + (p.otherAllowances || 0);
+      var base = basic + daAmt, emp = 0, gov = 0, pool = 0;
+      if (scheme === 'NPS' || scheme === 'UPS') {
+        emp = base * empPct / 100; gov = base * govPct / 100;
+        if (scheme === 'UPS') pool = base * rules.ups.govPoolPct / 100;
+        corpus = corpus * (1 + rm) + emp + gov;
+        totalEmp += emp; totalGov += gov; totalPool += pool;
+      }
+      // voluntary investments (contribution at start of month, monthly compounding)
+      var monthsDone = i - startIdx;
+      if (monthsDone > 0 && monthsDone % 12 === 0) sip = sip * (1 + (inv.sipStepPct || 0) / 100);
+      mf = (mf + sip) * (1 + mfRm); sipInvested += sip;
+      oth = (oth + (inv.otherMonthly || 0)) * (1 + othRm);
+      if (d.m === 4 && inv.ppfYearly) { ppf += inv.ppfYearly; ppfDeposited += inv.ppfYearly; }
+      ppfInterestAcc += ppf * (inv.ppfRate || 0) / 1200;
+      if (d.m === 3) { ppf += ppfInterestAcc; ppfInterestAcc = 0; }
+      months.push({ i: i, y: d.y, m: d.m, age: ageAt(dob, { y: d.y, m: d.m, d: daysInMonth(d.y, d.m) }),
+        service: Math.max(0, monthsBetween(doj, { y: d.y, m: d.m, d: daysInMonth(d.y, d.m) })) / 12,
+        basic: basic, inc: incThisMonth, da: da, daAmt: daAmt, hra: hra, hraRate: rate, gross: gross, net: gross - emp - (p.deductions || 0),
+        emp: emp, gov: gov, pool: pool, corpus: corpus, pc: pc });
+    }
+    ppf += ppfInterestAcc;
+
+    // Financial-year rows (snapshot at March, or retirement month)
+    var years = [], incSum = 0;
+    months.forEach(function (row, n) {
+      incSum += row.inc;
+      if (row.m === 3 || n === months.length - 1) {
+        var fy = row.m <= 3 ? (row.y - 1) + '-' + String(row.y).slice(2) : row.y + '-' + String(row.y + 1).slice(2);
+        years.push(Object.assign({}, row, { fy: fy, incYear: incSum })); incSum = 0;
+      }
+    });
+
+    var last = months[months.length - 1];
+    var last12 = months.slice(-12), avg12 = last12.reduce(function (s, x) { return s + x.basic; }, 0) / last12.length;
+    if (last12.length < 12) avg12 = (avg12 * last12.length + p.basic * (12 - last12.length)) / 12; // backfill with current pay
+    var lastBasic = last.basic, lastDa = last.da, emol = lastBasic * (1 + lastDa / 100);
+    var qsMonths = Math.max(0, monthsBetween(doj, fromIdxNext(retIdx)) - (p.qsDeductMonths || 0));
+    var halfYears = Math.floor(qsMonths / 6);
+
+    // Gratuity (OPS & UPS; NPS as per applicable orders – flagged)
+    var gHalf = Math.min(halfYears, rules.gratuity.maxHalfYears);
+    var gratuityRaw = emol * gHalf / rules.gratuity.divisor;
+    var gratuity = qsMonths >= rules.gratuity.minQSMonths ? Math.min(gratuityRaw, rules.gratuity.ceiling) : 0;
+    var serviceGratuity = 0;
+
+    // Leave encashment
+    var elDays = Math.min(Math.max(0, p.elAtRetirement || 0), rules.leave.maxDays);
+    var leave = emol / 30 * elDays;
+
+    // OPS
+    var o = rules.ops, ops = { eligible: qsMonths >= o.minQSMonths };
+    if (ops.eligible) {
+      var hy = Math.min(halfYears, o.maxHalfYears);
+      var basicPension = lastBasic * o.pensionPct / 100 * hy / o.maxHalfYears;
+      basicPension = Math.min(Math.max(basicPension, o.minPension * scale), o.maxPension * scale);
+      var cp = Math.min(p.commutePct, o.commutationMaxPct);
+      var commuted = basicPension * cp / 100;
+      ops = { eligible: true, halfYears: hy, lastBasic: lastBasic, basicPension: r0(basicPension), dr: r0(basicPension * lastDa / 100), drPct: lastDa,
+        commutePct: cp, commutedPortion: r0(commuted), commutationLump: r0(commuted * 12 * o.commutationFactor),
+        reducedPension: r0(basicPension - commuted), grossMonthly: r0(basicPension * (1 + lastDa / 100)),
+        inHandAfterCommutation: r0((basicPension - commuted) * (1 + lastDa / 100)),
+        familyPension: r0(Math.max(lastBasic * o.familyPct / 100, o.minPension * scale)),
+        enhancedFamily: r0(Math.min(lastBasic * o.enhancedFamilyPct / 100, basicPension)) };
+    } else {
+      serviceGratuity = emol / 2 * halfYears;
+    }
+
+    // NPS
+    var ns = rules.nps, nps = { corpus: r0(corpus) };
+    if (corpus <= ns.fullLumpUpTo) { nps.lumpMaxPct = 100; nps.rule = 'fullLump'; }
+    else if (corpus <= ns.midSlabUpTo) { nps.lumpMaxPct = ns.midSlabLump / corpus * 100; nps.rule = 'midSlab'; }
+    else { nps.lumpMaxPct = ns.maxLumpPct; nps.rule = 'standard'; }
+    var lp = Math.min(p.lumpPct, nps.lumpMaxPct);
+    if (nps.rule === 'standard') lp = Math.min(lp, 100 - ns.minAnnuityPct);
+    nps.lumpPct = lp; nps.lump = r0(corpus * lp / 100); nps.annuityCorpus = r0(corpus - nps.lump);
+    nps.monthlyPension = r0(nps.annuityCorpus * p.annuityPct / 1200);
+    nps.totalEmp = r0(totalEmp); nps.totalGov = r0(totalGov); nps.returnPct = retPct;
+    nps.contribTotal = r0(totalEmp + totalGov + (p.npsCorpus || 0));
+
+    // UPS
+    var u = rules.ups, ups = { eligible: qsMonths >= u.minQSMonths, avg12: r0(avg12) };
+    if (ups.eligible) {
+      var full = avg12 * u.payoutPct / 100;
+      var prop = full * Math.min(qsMonths, u.fullQSMonths) / u.fullQSMonths;
+      var afterBench = prop * Math.min(100, p.upsBenchmarkPct) / 100;
+      var floored = Math.max(afterBench, u.minPayout * scale);
+      var wd = Math.min(p.upsWithdrawPct, u.maxCorpusWithdrawPct);
+      ups.fullPayout = r0(full); ups.proportional = r0(prop); ups.payout = r0(floored * (1 - wd / 100));
+      ups.minApplied = floored > afterBench; ups.withdrawPct = wd; ups.corpusWithdrawn = r0(corpus * wd / 100);
+      ups.dr = r0(ups.payout * lastDa / 100); ups.grossMonthly = r0(ups.payout * (1 + lastDa / 100));
+      ups.family = r0(ups.payout * u.familyPct / 100);
+    }
+    ups.lumpSum = r0(emol * u.lumpPctPerHalfYear / 100 * halfYears);
+    ups.individualCorpus = r0(corpus); ups.poolContribution = r0(totalPool);
+
+    // Inflation
+    var yearsToRet = (retIdx - startIdx) / 12, pvF = Math.pow(1 + p.inflationPct / 100, yearsToRet);
+    var monthlyIncome = scheme === 'OPS' ? (ops.eligible ? ops.inHandAfterCommutation : 0) : scheme === 'UPS' ? (ups.grossMonthly || 0) : nps.monthlyPension;
+
+    var invest = { mf: r0(mf), sipInvested: r0(sipInvested), ppf: r0(ppf), ppfDeposited: r0(ppfDeposited), other: r0(oth) };
+    invest.total = invest.mf + invest.ppf + invest.other;
+
+    var lumpSums = { gratuity: r0(gratuity + serviceGratuity), leave: r0(leave), investments: invest.total };
+    if (scheme === 'OPS') lumpSums.commutation = ops.eligible ? ops.commutationLump : 0;
+    if (scheme === 'NPS') lumpSums.npsLump = nps.lump;
+    if (scheme === 'UPS') { lumpSums.upsLump = ups.lumpSum; lumpSums.upsCorpusWithdrawn = ups.corpusWithdrawn || 0; }
+    var lumpTotal = Object.keys(lumpSums).reduce(function (s, k) { return s + lumpSums[k]; }, 0);
+
+    return {
+      ok: true, warnings: v.warnings, eligibility: eligibility(p, rules), scenario: scenarioKey || 'moderate',
+      assumptions: { fitment: fitment, daPerYear: daPerYear, returnPct: retPct, inflationPct: p.inflationPct, annuityPct: p.annuityPct, realGainPct: realGain, futurePCs: !!p.futurePCs, pc8Enabled: p.pc8Enabled && p.payCommission === '7th', pc8Implementation: p.pc8Implementation },
+      calcDate: fmtDate(calc), retirementDate: fmtDate(rDate), yearsToRetirement: yearsToRet, qsMonths: qsMonths, halfYears: halfYears,
+      current: months[0], atRetirement: last, avg12: r0(avg12), events: events, arrears: r0(arrears), revised: revised,
+      months: months, years: years, ops: ops, nps: nps, ups: ups,
+      gratuity: r0(gratuity), gratuityRaw: r0(gratuityRaw), gratuityCapped: gratuityRaw > rules.gratuity.ceiling, serviceGratuity: r0(serviceGratuity),
+      leave: { days: elDays, amount: r0(leave), requested: p.elAtRetirement },
+      investments: invest, lumpSums: lumpSums, lumpTotal: r0(lumpTotal), monthlyIncome: r0(monthlyIncome),
+      inflation: { factor: pvF, monthlyIncomeToday: r0(monthlyIncome / pvF), lumpTotalToday: r0(lumpTotal / pvF), lastGrossToday: r0(last.gross / pvF) }
+    };
+  }
+  function r1(x) { return Math.round(x * 10) / 10; }
+  function fromIdxNext(i) { return fromIdx(i + 1); }
+
+  function presentValue(fv, inflPct, years) { return fv / Math.pow(1 + inflPct / 100, years); }
+  function sipFutureValue(monthly, annualPct, months, stepPct) {
+    var rm = Math.pow(1 + annualPct / 100, 1 / 12) - 1, v = 0, s = monthly;
+    for (var i = 0; i < months; i++) { if (i > 0 && i % 12 === 0) s *= 1 + (stepPct || 0) / 100; v = (v + s) * (1 + rm); }
+    return v;
+  }
+
+  var api = { DEFAULT_RULES: DEFAULT_RULES, project: project, validate: validate, eligibility: eligibility, retirementDate: retirementDate,
+    parseDate: parseDate, presentValue: presentValue, sipFutureValue: sipFutureValue, hraRate: hraRate, merge: merge, fmtDate: fmtDate };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.HPP = api;
+})(this);
+
+</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const KEEP = 50, INFL = 6, POST_RET = 8, RET_YEARS = 25, SIP_RET = 12, STEP = 10;
+const nf = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
+const inr = x => '₹' + nf.format(Math.round(x || 0));
+const short = x => { x = Math.round(x || 0); const a = Math.abs(x); return a >= 1e7 ? '₹' + (x / 1e7).toFixed(2) + ' Cr' : a >= 1e5 ? '₹' + (x / 1e5).toFixed(2) + ' L' : inr(x); };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang = 'en'; try { lang = localStorage.getItem('hpp_lang') === 'hi' ? 'hi' : 'en'; } catch (e) {}
+const L = (en, hi) => lang === 'hi' ? hi : en;
+const HI = {
+ fp:'वित्तीय योजनाकार | म्यूचुअल फंड विशेषज्ञ', h1:'जानिए अपनी रिटायरमेंट और पेंशन। क्या यह आपके लक्ष्य के लिए काफ़ी है?', sub:'हरियाणा पेंशन प्लानर बताता है कि रिटायरमेंट पर आपको क्या मिलेगा – और आज के पैसे में उसकी असली कीमत क्या है।',
+ st1:'आपकी पेंशन व पैसा', st2:'क्या यह काफ़ी है?', st3:'कमी कैसे पूरी करें',
+ lName:'आपका नाम (वैकल्पिक)', lDob:'जन्म तिथि', lDoj:'सेवा में ज्वाइनिंग की तिथि', lGrp:'रिटायरमेंट आयु', lBasic:'वर्तमान बेसिक पे (₹/माह)', hBasic:'पे स्लिप से। 63% DA अपने-आप जुड़ जाता है।', lScheme:'पेंशन योजना', lCorpus:'वर्तमान NPS बैलेंस (₹)', lPc:'8वां वेतन आयोग (अनुमानित)', hPc:'अभी अधिसूचित नहीं। हरियाणा में 2028 से; आगे हर 10 साल में।', lUnk:'पता नहीं – ज्वाइनिंग तिथि से अनुमान लगाएं', lSav:'आज आपकी अन्य बचत (₹)', hSav:'रिटायरमेंट के लिए म्यूचुअल फंड, FD, PPF।',
+ lGoal:'रिटायरमेंट के बाद मासिक खर्च – आज के पैसे में (₹)', hGoal:'आज आपके परिवार का एक आरामदायक महीना कितने में चलता है।', go:'मेरी रिटायरमेंट जांचें',
+ b1:'आपकी मासिक पेंशन, आज के पैसे में', b2:'रिटायरमेंट पर एकमुश्त पैसा, आज के पैसे में', cmpH:'रिटायरमेंट पर बनाम आज के पैसे में (6% महंगाई)', gapH:'क्या यह आपके लक्ष्य के लिए काफ़ी है?',
+ helpH:'मैं आपकी मदद कैसे करूंगा', sipH:'कमी पूरी करने के लिए हर महीने SIP शुरू करें', h1t:'आपके असली आंकड़े जांचें', h1d:'आपकी बेसिक पे, सेवा, NPS/UPS स्टेटमेंट और लाभ आपके रिकॉर्ड से जांचता हूँ।', h2t:'रिटायरमेंट लक्ष्य तय करें', h2d:'मासिक खर्च, बच्चों की पढ़ाई, शादी, घर – सब आज के पैसे में।', h3t:'कमी पूरी करने का प्लान', h3d:'आसान म्यूचुअल फंड SIP प्लान जो आपकी सैलरी और DA के साथ बढ़े।', h4t:'हर साल समीक्षा', h4d:'हर DA बढ़ोतरी, वेतन आयोग या प्रमोशन के बाद प्लान अपडेट करते हैं।',
+ ctaH:'अपना व्यक्तिगत रिटायरमेंट प्लान पाएं – पहली कॉल फ्री', ctaB:'WhatsApp पर विकास से बात करें',
+ disc:'हरियाणा पेंशन प्लानर विकास चहल द्वारा प्रस्तुत एक स्वतंत्र रिटायरमेंट योजना टूल है। यह हरियाणा सरकार की आधिकारिक वेबसाइट या अधिकृत पेंशन कैलकुलेटर नहीं है। सभी परिणाम उपलब्ध अधिसूचनाओं, नियमों और मान्यताओं पर आधारित अनुमान हैं। वास्तविक लाभ सेवा रिकॉर्ड, पात्रता और सक्षम प्राधिकारी की स्वीकृति पर निर्भर हैं। भविष्य के DA, वेतन आयोग, रिटर्न और एन्युटी दरों की गारंटी नहीं है। म्यूचुअल फंड निवेश बाज़ार जोखिमों के अधीन हैं।'
+};
+const EN = {}; document.querySelectorAll('[data-t]').forEach(e => EN[e.dataset.t] = e.innerHTML);
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach(e => { const v = lang === 'hi' ? HI[e.dataset.t] : EN[e.dataset.t]; if (v) e.innerHTML = v; });
+  $('l-en').setAttribute('aria-pressed', lang === 'en'); $('l-hi').setAttribute('aria-pressed', lang === 'hi');
+  if (typeof corpusUI === "function") corpusUI(); if (shown) run();
+}
+const setLang = l => { lang = l; try { localStorage.setItem('hpp_lang', l); } catch (e) {} applyLang(); };
+$('l-en').onclick = () => setLang('en'); $('l-hi').onclick = () => setLang('hi');
+
+const today = () => { const n = new Date(); return n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0'); };
+const val = id => parseFloat($(id).value) || 0;
+$('scheme').onchange = () => { $('w-corpus').hidden = $('scheme').value === 'OPS'; if (shown) run(); };
+
+// Estimate today's NPS balance from joining date when the employee doesn't know it.
+// Pay is projected backwards (3% increments; 7th CPC DA history from 01.2016; pre-2016 pay ≈ 7th CPC pay ÷ 1.14 with ~8% a year emolument growth).
+// Contribution 10% employee + govt 10% (14% from 04.2019); NPS return 9% a year. Approximate – actual PRAN balance can differ.
+const DA_HIST = [[2016,1,0],[2016,7,2],[2017,1,4],[2017,7,5],[2018,1,7],[2018,7,9],[2019,1,12],[2019,7,17],[2021,7,28],[2022,1,34],[2022,7,38],[2023,1,42],[2023,7,46],[2024,1,50],[2024,7,53],[2025,1,55],[2025,7,58],[2026,1,60],[2026,7,63]];
+function daAt(i) { let v = 0; DA_HIST.forEach(([y, m, d]) => { if (y * 12 + m - 1 <= i) v = d; }); return v; }
+function estimateNps(basicNow, dojStr) {
+  const j = HPP.parseDate(dojStr); if (!j || !(basicNow > 0)) return 0;
+  const n = new Date(), now = n.getFullYear() * 12 + n.getMonth(), start = Math.max(j.y * 12 + j.m, 2006 * 12), i16 = 2016 * 12;
+  const rm = Math.pow(1.09, 1 / 12) - 1; let c = 0;
+  const basicAt = i => { let incs = 0; for (let k = i + 1; k < now; k++) if (k % 12 === 6) incs++; return basicNow / Math.pow(1.03, incs); };
+  const e16 = basicAt(i16);
+  for (let i = start; i < now; i++) {
+    const E = i >= i16 ? basicAt(i) * (1 + daAt(i) / 100) : e16 / 1.14 / Math.pow(1.08, (i16 - i) / 12);
+    c = c * (1 + rm) + E * (10 + (i >= 2019 * 12 + 3 ? 14 : 10)) / 100;
+  }
+  return Math.round(c / 1000) * 1000;
+}
+function corpusUI() {
+  const u = $('unk').checked; $('corpus').disabled = u;
+  if (u) { const e = estimateNps(val('basic'), $('doj').value); $('corpus').value = e; $('h-corpus').textContent = L('Estimated from joining date and pay history (approx.). Untick to enter your PRAN balance.', 'ज्वाइनिंग तिथि और वेतन इतिहास से अनुमान (लगभग)। PRAN बैलेंस डालने के लिए टिक हटाएं।'); }
+  else $('h-corpus').textContent = L('Check your PRAN statement. Approximate is fine.', 'PRAN स्टेटमेंट देखें। अनुमान भी चलेगा।');
+}
+$('unk').onchange = () => { corpusUI(); if (shown) run(); };
+
+function plan(fitOverride) {
+  if ($('unk').checked) corpusUI();
+  const scheme = $('scheme').value;
+  const m = HPP.project({ calcDate: today(), dob: $('dob').value, doj: $('doj').value, retireAge: +$('grp').value, basic: val('basic'), scheme,
+    upsOpted: scheme === 'UPS', advertisedBefore2005: false, npsCorpus: scheme === 'OPS' ? 0 : val('corpus'), hraClass: 'Z', commutePct: 0,
+    pc8Enabled: (fitOverride ?? +$('pc').value) > 0, fitment: (fitOverride ?? +$('pc').value) || null, futurePCs: (fitOverride ?? +$('pc').value) > 0,
+    inflationPct: INFL, inv: { sip: 0, mfCorpus: 0, ppfYearly: 0, ppfBalance: 0, otherCorpus: val('savings'), otherMonthly: 0, otherReturn: POST_RET } }, null, 'moderate');
+  if (!m.ok) return { m };
+  const n = m.yearsToRetirement, f = Math.pow(1 + INFL / 100, n), goal = val('goal');
+  const P = m.monthlyIncome, grows = scheme !== 'NPS';
+  // corpus needed at retirement to fund (goal − pension) for RET_YEARS, expenses rising with inflation
+  let need = 0, firstGap = 0;
+  for (let t = 0; t < RET_YEARS; t++) {
+    const exp = goal * f * Math.pow(1 + INFL / 100, t), inc = P * (grows ? Math.pow(1 + INFL / 100, t) : 1);
+    const s = Math.max(0, exp - inc) * 12; if (t === 0) firstGap = s / 12;
+    need += s / Math.pow(1 + POST_RET / 100, t);
+  }
+  const lump = m.lumpTotal, usable = lump * KEEP / 100, extra = Math.max(0, need - usable), months = Math.round(n * 12);
+  const unit = HPP.sipFutureValue(1, SIP_RET, months, STEP);
+  const sip = extra > 0 && unit > 0 ? Math.ceil(extra / unit / 500) * 500 : 0;
+  return { m, n, f, goal, P, grows, need, lump, usable, extra, sip, firstGap, scheme };
+}
+
+let shown = false;
+function run() {
+  const r = plan(), m = r.m;
+  if (!m.ok) {
+    const E = { invalidDob: L('Enter a valid date of birth.', 'सही जन्म तिथि भरें।'), invalidDoj: L('Enter a valid joining date.', 'सही ज्वाइनिंग तिथि भरें।'), invalidBasic: L('Enter your basic pay.', 'अपनी बेसिक पे भरें।'), alreadyRetired: L('Retirement date has already passed.', 'रिटायरमेंट तिथि निकल चुकी है।'), dojBeforeAdult: L('Joining date looks wrong.', 'ज्वाइनिंग तिथि गलत लगती है।'), dojAfterRetirement: L('Joining date is after retirement.', 'ज्वाइनिंग तिथि रिटायरमेंट के बाद है।') };
+    $('err').innerHTML = m.errors.map(e => `<div class="err">${esc(E[e] || e)}</div>`).join(''); return;
+  }
+  $('err').innerHTML = '';
+  const { n, f, goal, P, scheme } = r, ry = m.retirementDate.slice(0, 4), name = $('name').value.trim();
+  const today$ = x => x / f;
+  $('r-title').textContent = (name ? name + ', ' : '') + L(`${name ? 'you' : 'You'} retire in ${ry} – ${n.toFixed(1)} years from now`, `आप ${ry} में रिटायर होंगे – ${n.toFixed(1)} साल बाद`);
+  const el = m.eligibility.notes.length ? L(' · Check your scheme eligibility with your DDO.', ' · अपनी योजना की पात्रता DDO से जांचें।') : '';
+  $('r-meta').textContent = L(`${scheme} · basic ${inr(m.current.basic)} today → ${inr(m.atRetirement.basic)} at retirement · all values also shown in today's money at ${INFL}% inflation`, `${scheme} · बेसिक आज ${inr(m.current.basic)} → रिटायरमेंट पर ${inr(m.atRetirement.basic)} · सभी राशियाँ ${INFL}% महंगाई पर आज के पैसे में भी`) + el;
+
+  $('b1').textContent = inr(today$(P)) + L('/month', '/माह');
+  $('b1t').innerHTML = L(`shown as <s>${inr(P)}</s> in ${ry}`, `${ry} में <s>${inr(P)}</s> दिखेगी`);
+  $('b2').textContent = short(today$(r.lump));
+  $('b2t').innerHTML = L(`shown as <s>${short(r.lump)}</s> in ${ry}`, `${ry} में <s>${short(r.lump)}</s> दिखेगा`);
+
+  const L1 = m.lumpSums, rows = [
+    [L('Last salary (gross, monthly)', 'अंतिम सैलरी (ग्रॉस, मासिक)'), m.atRetirement.gross],
+    [L(scheme === 'NPS' ? 'Monthly pension (NPS annuity)' : scheme === 'UPS' ? 'Monthly pension (UPS payout + DR)' : 'Monthly pension (OPS + DR)', 'मासिक पेंशन'), P],
+    [L('Gratuity', 'ग्रेच्युटी'), L1.gratuity],
+    [L('Leave encashment', 'लीव एनकैशमेंट'), L1.leave],
+    ...(L1.npsLump ? [[L('NPS lump sum (60%)', 'NPS एकमुश्त (60%)'), L1.npsLump]] : []),
+    ...(L1.upsLump ? [[L('UPS lump sum', 'UPS एकमुश्त'), L1.upsLump]] : []),
+    ...(L1.investments ? [[L('Your other savings (grown)', 'आपकी अन्य बचत (बढ़कर)'), L1.investments]] : [])
+  ];
+  $('cmp').innerHTML = `<tr><th></th><th>${L('At retirement', 'रिटायरमेंट पर')} (${ry})</th><th>${L("In today's money", 'आज के पैसे में')}</th></tr>` +
+    rows.map(([a, v]) => `<tr><td>${a}</td><td class="num">${inr(v)}</td><td class="num t">${inr(today$(v))}</td></tr>`).join('') +
+    `<tr><td><b>${L('Total one-time money', 'कुल एकमुश्त पैसा')}</b></td><td class="num"><b>${inr(r.lump)}</b></td><td class="num t">${inr(today$(r.lump))}</td></tr>`;
+  const pctSal = P / m.atRetirement.gross * 100;
+  $('eye').innerHTML = L(`<b>₹1 lakh in ${ry} will buy only what ${inr(100000 / f)} buys today.</b> Your pension will be about <b>${pctSal.toFixed(0)}%</b> of your last salary.${scheme === 'NPS' ? ' NPS annuity does not increase with DA – after 10 years of retirement it will be worth only ' + inr(today$(P) / Math.pow(1.06, 10)) + ' a month in today\'s money.' : ''}`,
+    `<b>${ry} में ₹1 लाख से वही मिलेगा जो आज ${inr(100000 / f)} में मिलता है।</b> आपकी पेंशन अंतिम सैलरी का लगभग <b>${pctSal.toFixed(0)}%</b> होगी।${scheme === 'NPS' ? ' NPS एन्युटी DA के साथ नहीं बढ़ती – रिटायरमेंट के 10 साल बाद इसकी कीमत आज के पैसे में केवल ' + inr(today$(P) / Math.pow(1.06, 10)) + ' प्रति माह रह जाएगी।' : ''}`);
+
+  // Gap
+  const p0 = today$(P), p10 = r.grows ? p0 : p0 / Math.pow(1.06, 10), mx = Math.max(goal, p0, 1);
+  const gapToday = Math.max(0, goal - p0), ok = r.extra <= 0 && gapToday <= 0 && r.grows;
+  $('verdict').className = 'verdict ' + (ok ? 'ok' : 'bad');
+  $('verdict').textContent = ok ? L('Yes – your pension covers this goal.', 'हाँ – आपकी पेंशन इस लक्ष्य के लिए काफ़ी है।')
+    : gapToday > 0 ? L(`Your pension is short by ${inr(gapToday)} a month (in today's money)`, `आपकी पेंशन में हर महीने ${inr(gapToday)} की कमी (आज के पैसे में)`)
+    : L('Enough at first – but NPS pension loses value every year', 'शुरू में काफ़ी – पर NPS पेंशन की कीमत हर साल घटती है');
+  const bar = (lbl, v, c) => `<div class="r"><span>${lbl}</span><span class="tr"><i style="width:${Math.min(100, v / mx * 100).toFixed(1)}%;background:${c}"></i></span><b class="num">${inr(v)}</b></div>`;
+  $('bars').innerHTML = bar(L('Your monthly goal', 'आपका मासिक लक्ष्य'), goal, 'var(--blue)') + bar(L('Pension (first year)', 'पेंशन (पहला साल)'), p0, 'var(--green)') +
+    (r.grows ? '' : bar(L('Pension after 10 years', '10 साल बाद पेंशन'), p10, '#c98a12'));
+  $('gapNote').hidden = ok;
+  $('gapNote').textContent = L(`All in today's money. To keep your lifestyle for ${RET_YEARS} years after retirement you need about ${short(r.need)} at retirement on top of your pension. Assuming you keep ${KEEP}% of your one-time money (${short(r.usable)}) for monthly income – the rest goes to house, children and emergencies – the shortfall is ${short(r.extra)}.`,
+    `सब आज के पैसे में। रिटायरमेंट के बाद ${RET_YEARS} साल तक यही जीवनशैली रखने के लिए पेंशन के अलावा रिटायरमेंट पर लगभग ${short(r.need)} चाहिए। मान लें आप एकमुश्त पैसे का ${KEEP}% (${short(r.usable)}) मासिक आय के लिए रखते हैं – बाकी घर, बच्चों और आपात स्थिति के लिए – तो कमी ${short(r.extra)} है।`);
+
+  // Pay Commission objection handler
+  const fitNow = +$('pc').value, alt = fitNow === 2.28 ? null : plan(2.28);
+  if (alt && alt.m.ok) {
+    const g2 = Math.max(0, goal - alt.P / alt.f);
+    $('pcLine').hidden = false;
+    $('pcLine').innerHTML = g2 > 0
+      ? L(`<b>Even if the 8th Pay Commission gives 2.28 fitment,</b> your pension will be ${inr(alt.P / alt.f)}/month in today's money – still short by <b>${inr(g2)}</b> a month.`, `<b>8वां वेतन आयोग 2.28 फिटमेंट दे तब भी,</b> आपकी पेंशन आज के पैसे में ${inr(alt.P / alt.f)}/माह होगी – फिर भी हर महीने <b>${inr(g2)}</b> की कमी।`)
+      : L(`With 2.28 fitment your pension would reach ${inr(alt.P / alt.f)}/month in today's money – but no fitment factor has been announced yet. Don't plan on the best case.`, `2.28 फिटमेंट पर पेंशन आज के पैसे में ${inr(alt.P / alt.f)}/माह होगी – पर अभी कोई फिटमेंट घोषित नहीं हुआ। सबसे अच्छे अनुमान पर प्लान न करें।`);
+  } else $('pcLine').hidden = true;
+
+  // Help
+  const noSip = r.sip <= 0;
+  $('sipAmt').textContent = noSip ? (ok ? L('You are on track', 'आप सही रास्ते पर हैं') : L('No extra SIP needed', 'अतिरिक्त SIP की ज़रूरत नहीं')) : inr(r.sip) + L('/month', '/माह');
+  $('sipNote').textContent = noSip && !ok ? L(`Your gratuity and lump sums can fill the gap – but only if they are invested well and paid out monthly (SWP). I will plan that for you so the money lasts ${RET_YEARS}+ years.`, `आपकी ग्रेच्युटी और एकमुश्त राशि कमी पूरी कर सकती है – पर तभी जब सही निवेश हो और हर महीने निकासी (SWP) हो। यह पैसा ${RET_YEARS}+ साल चले, इसका प्लान मैं बनाऊंगा।`) : noSip ? L('I can still help you protect this – tax planning, the right NPS/UPS choices and investments for your children\'s goals.', 'फिर भी मैं इसे सुरक्षित रखने में मदद कर सकता हूँ – टैक्स प्लानिंग, सही NPS/UPS विकल्प और बच्चों के लक्ष्यों के लिए निवेश।')
+    : L(`Increase it by ${STEP}% every year (with your DA hikes). Builds about ${short(r.extra)} by ${ry} at an assumed ${SIP_RET}% return. That is ${short(r.extra / f)} in today's money.`, `हर साल ${STEP}% बढ़ाएं (DA बढ़ोतरी के साथ)। ${SIP_RET}% अनुमानित रिटर्न पर ${ry} तक लगभग ${short(r.extra)} बनेगा – आज के पैसे में ${short(r.extra / f)}।`);
+
+  const npsLine = scheme !== 'OPS' ? `NPS balance: ${inr(val('corpus'))}${$('unk').checked ? ' (estimated)' : ''}\n` : '';
+  const msg = `Namaste Vikas ji, I have used your Haryana Pension Planner. I want to understand my retirement corpus, pension and future financial planning. Please guide me.\n\n${name ? 'Name: ' + name + '\n' : ''}Scheme: ${scheme}, retiring ${ry}\n8th PC assumed: ${fitNow ? fitNow.toFixed(2) : 'none'}\n${npsLine}Pension: ${inr(P)}/month (= ${inr(p0)} in today's money)\nMy goal: ${inr(goal)}/month (today's money)\n${gapToday > 0 ? 'Pension gap: ' + inr(gapToday) + '/month (today\'s money)\n' : ''}${r.sip ? 'SIP needed: ' + inr(r.sip) + '/month' : ''}`;
+  $('wa').href = 'https://wa.me/919399279381?text=' + encodeURIComponent(msg);
+  $('assume').textContent = L(`Assumptions: DA 63% today rising 6 points a year; ${fitNow ? `next Pay Commission assumed (fitment ${fitNow.toFixed(2)}, Haryana from 2028, later every 10 years – not official)` : 'no Pay Commission revision'}; NPS return 10%; annuity 6.5%; inflation ${INFL}%; money after retirement earns ${POST_RET}%; ${RET_YEARS} years of retirement; SIP return ${SIP_RET}% with ${STEP}% yearly step-up; ${KEEP}% of one-time money kept for monthly income; gratuity ceiling ₹25 lakh; leave encashment 300 days.`,
+    `मान्यताएं: DA आज 63%, हर साल 6 अंक बढ़ोतरी; ${fitNow ? `अगला वेतन आयोग (फिटमेंट ${fitNow.toFixed(2)}, हरियाणा में 2028 से – आधिकारिक नहीं)` : 'कोई वेतन आयोग नहीं'}; NPS रिटर्न 10%; एन्युटी 6.5%; महंगाई ${INFL}%; रिटायरमेंट के बाद पैसे पर ${POST_RET}%; ${RET_YEARS} साल रिटायरमेंट; SIP रिटर्न ${SIP_RET}% व ${STEP}% वार्षिक स्टेप-अप; ग्रेच्युटी सीमा ₹25 लाख; लीव एनकैशमेंट 300 दिन।`);
+  ['res', 'gap', 'help'].forEach(id => $(id).hidden = false);
+}
+$('f').addEventListener('submit', e => { e.preventDefault(); const first = !shown; shown = true; run(); if (first && !$('res').hidden) $('res').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); });
+let tm; $('f').addEventListener('input', e => { if (['basic','doj'].includes(e.target.id) && $('unk').checked) corpusUI(); if (!shown) return; clearTimeout(tm); tm = setTimeout(run, 250); });
+$('f').addEventListener('change', () => { if (shown) run(); });
+$('wa').href = 'https://wa.me/919399279381';
+$('w-corpus').hidden = $('scheme').value === 'OPS';
+corpusUI();
+if (lang === 'hi') applyLang();
+}
+
+</script>
+</body>
+</html>
